@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>河北水利电力学院智慧导航WebGIS系统</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol@v7.3.0/ol.css">
+    <link rel="stylesheet" href="作业三.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>河北水利电力学院智慧导航WebGIS系统</h1>
+        </div>
+
+        <div class="sidebar">
+            <div class="panel">
+                <h3>功能控制</h3>
+                <button id="btn-measure" class="btn">距离量测</button>
+                <button id="btn-draw-path" class="btn">绘制导航路径</button>
+                <button id="btn-clear" class="btn">清除绘制</button>
+                <button id="btn-exit-draw" class="btn"> 退出绘制</button>
+            </div>
+
+            <div class="panel">
+                <h3>坐标信息</h3>
+                <p id="coord-info">经度: -- 纬度: --</p>
+            </div>
+
+            <div class="panel">
+                <h3> 校园地点</h3>
+                <ul id="poi-list">
+                    <li onclick="goToPOI(116.8042, 38.2933)">南门</li>
+                    <li onclick="goToPOI(116.8042, 38.2958)">图书馆</li>
+                    <li onclick="goToPOI(116.8042, 38.2965)">第一食堂</li>
+                    <li onclick="goToPOI(116.8016, 38.2963)">第三食堂</li>
+                    <li onclick="goToPOI(116.8033, 38.2968)">三号宿舍楼</li>
+                    <li onclick="goToPOI(116.8005, 38.2965)">快递站</li>
+                    <li onclick="goToPOI(116.8002, 38.2961)">西门</li>
+                </ul>
+            </div>
+        </div>
+
+        <div id="map" class="map"></div>
+    </div>
+
+    <div id="popup" class="ol-popup">
+        <div id="popup-content"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/ol@v7.3.0/dist/ol.js"></script>
+    <script src="作业三.js"></script>
+</body>
+</html>
